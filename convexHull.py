@@ -1,4 +1,3 @@
-# ...existing code...
 from typing import List, Tuple
 
 Point = Tuple[float, float]
